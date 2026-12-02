@@ -46,19 +46,19 @@ Stan projektu
 -------------
 
 
-.. figure:: _static/meldog_render.png
-   :alt: Render robota
-   :width: 80%
-   :align: center
+.. .. figure:: _static/meldog_render.png
+..    :alt: Render robota
+..    :width: 80%
+..    :align: center
  
-   Render docelowej konstrukcji.
+..    Render docelowej konstrukcji.
  
-.. figure:: _static/img/zdjecie.jpg
-   :alt: Aktualna konstrukcja
-   :width: 80%
-   :align: center
+.. .. figure:: _static/img/zdjecie.jpg
+..    :alt: Aktualna konstrukcja
+..    :width: 80%
+..    :align: center
  
-   Aktualny stan konstrukcji ([data]).
+..    Aktualny stan konstrukcji ([data]).
  
 
 * Zrobione: [lista]
@@ -77,7 +77,7 @@ Podstawowe parametry
      - Wartość
      - Status
    * - Masa
-     - [... kg]
+     - 25 kg
      - [założona / zmierzona]
    * - Wymiary (dł. × szer. × wys.)
      - [... × ... × ... mm]

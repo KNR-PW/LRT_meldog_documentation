@@ -1,19 +1,4 @@
 /* imports */
-/* @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
-
-
-body {
-    font-family: 'IBM Plex Sans', sans-serif;
-    line-height: 1.65;
-    color: #212529;
-}
-
-code, kbd, pre, .rst-content tt {
-    font-family: 'IBM Plex Mono', monospace !important;
-    font-size: 1.5em;
-} */
-
-/* Import z Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 body {
@@ -69,6 +54,13 @@ article p {
 table.docutils,
 div.highlight {
   margin: 1.5rem 0;
+}
+
+
+/* Odstęp nad blokiem rysunku */
+figure, .figure {
+    margin-top: 3rem !important;
+    margin-bottom: 2rem;
 }
 
 

@@ -11,13 +11,15 @@
 # -- Project information -----------------------------------------------------
 
 project = 'Meldog-dokumentacja'
-copyright = '2026, Koło Naukowe Robotyków'
 author = 'Ewa Kułaga'
-release = '0'
+release = '0.2'
+
 
 # -- General configuration ---------------------------------------------------
 
-extensions = []
+extensions = [
+    'sphinx_design'
+]
 
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
